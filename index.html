@@ -36,7 +36,7 @@
     {"@type":"Question","name":"Is this legal advice?","acceptedAnswer":{"@type":"Answer","text":"No. Ad Policy Preflight is a screening aid, not legal, tax or compliance advice. Official platform policies always take priority."}},
     {"@type":"Question","name":"Which platforms does it cover?","acceptedAnswer":{"@type":"Answer","text":"Meta (Facebook and Instagram), TikTok, Google Ads and YouTube. Each rule shows which platforms it relates to and links to the official policy source. The tool is not affiliated with any of these companies."}},
     {"@type":"Question","name":"What is the difference between Likely issue and Review candidate?","acceptedAnswer":{"@type":"Answer","text":"A Likely issue is a pattern that commonly conflicts with a stated policy. A Review candidate is a lower-confidence pattern that may be fine in context but deserves a second look."}},
-    {"@type":"Question","name":"Is it free? What is the Pro packet?","acceptedAnswer":{"@type":"Answer","text":"The scanner is free. A Pro Remediation Packet is planned and is not on sale yet. No payment is collected today, and any launch price is only a hypothesis."}}
+    {"@type":"Question","name":"Is it free? What is the Pro packet?","acceptedAnswer":{"@type":"Answer","text":"The scanner is free. The optional Pro Remediation Packet is a one-time $29 digital download (22-page PDF and editable Markdown) sold through Gumroad. It is a screening and rewriting aid only — not legal advice, not affiliated with the platforms, and no approval is guaranteed."}}
   ]
 }
 </script>
@@ -92,6 +92,10 @@ mark{background:#ffe27a;color:#1b2033;border-radius:3px;padding:0 2px}
 .pro{border:2px dashed #aab6f5;background:var(--brand2);border-radius:12px;padding:14px;margin-top:16px}
 .pro h3{margin:0 0 6px;font-size:18px}
 .pro p{margin:4px 0;font-size:14px}
+.pro .buy{display:inline-block;margin:6px 0 4px;background:var(--brand);color:#fff;font-weight:700;text-decoration:none;border-radius:10px;padding:12px 20px}
+.pro .buy:hover{filter:brightness(1.08)}
+.pro .buy:focus-visible{outline:3px solid #9db0ff;outline-offset:2px}
+.pro .fine{font-size:12px;color:var(--mute)}
 section.info{padding:6px 0}
 section.info h2{font-size:22px;margin:26px 0 8px}
 .grid{display:grid;grid-template-columns:1fr;gap:10px}
@@ -108,7 +112,7 @@ footer{padding:24px 0 40px;color:var(--mute);font-size:13px}
 textarea{background:#12151f;border-color:#3a4366}
 .plats label,.item,.gcard,details{background:#1b2030}
 .snip{background:#12151f}
-button.primary{color:#0e1220}
+button.primary,.pro .buy{color:#0e1220}
 button.ghost{background:#1b2030}
 mark{background:#7a5f00;color:#fff}
 .tag{color:#cfd7ff}
@@ -154,9 +158,11 @@ mark{background:#7a5f00;color:#fff}
   <div class="btns" style="margin-top:12px"><button type="button" class="ghost" id="rescan">Edit and rescan</button></div>
   <div class="disc">This is a screening aid, not legal advice. It is not affiliated with Meta, TikTok, Google or YouTube. Official policies take priority, platforms make the final decision, and no outcome is guaranteed. Matches are text patterns only and may be false positives. Your text was processed only in this browser.</div>
   <div class="pro">
-    <h3>Pro Remediation Packet — coming soon ($29 launch price, no payment collected today)</h3>
-    <p>Planned: suggested rewrites, disclosure blocks, platform-specific appeal templates and a pre-submission checklist.</p>
-    <p>The $29 figure is a hypothesis and may change. Nothing is for sale yet and no payment details are collected on this page.</p>
+    <h3>Pro Remediation Packet — $29</h3>
+    <p>A 22-page working manual for acting on a flag: rewrite frameworks for 12 policy categories, a 16-point pre-submission checklist, a platform quick reference, a rejection response SOP with neutral review-request templates, and a disclosure block library.</p>
+    <p>One-time digital download (PDF + editable Markdown) delivered through Gumroad.</p>
+    <p><a class="buy" href="https://seungchul.gumroad.com/l/ad-policy-preflight-pro" target="_blank" rel="noopener noreferrer">Get Pro Packet — $29</a></p>
+    <p class="fine">Not legal advice. Not affiliated with Meta, TikTok, Google or YouTube. Official policy always governs. No approval is guaranteed or implied.</p>
   </div>
 </div>
 
@@ -189,7 +195,7 @@ mark{background:#7a5f00;color:#fff}
   <details><summary>Is this legal advice?</summary><p>No. Ad Policy Preflight is a screening aid, not legal, tax or compliance advice. Official platform policies always take priority.</p></details>
   <details><summary>Which platforms does it cover?</summary><p>Meta (Facebook and Instagram), TikTok, Google Ads and YouTube. Each rule shows which platforms it relates to and links to the official policy source. The tool is not affiliated with any of these companies.</p></details>
   <details><summary>What is the difference between Likely issue and Review candidate?</summary><p>A Likely issue is a pattern that commonly conflicts with a stated policy. A Review candidate is a lower-confidence pattern that may be fine in context but deserves a second look.</p></details>
-  <details><summary>Is it free? What is the Pro packet?</summary><p>The scanner is free. A Pro Remediation Packet is planned and is not on sale yet. No payment is collected today, and any launch price is only a hypothesis.</p></details>
+  <details><summary>Is it free? What is the Pro packet?</summary><p>The scanner is free. The optional Pro Remediation Packet is a one-time $29 digital download (22-page PDF and editable Markdown) sold through Gumroad. It is a screening and rewriting aid only — not legal advice, not affiliated with the platforms, and no approval is guaranteed.</p></details>
 </section>
 </main>
 

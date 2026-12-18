@@ -8,4 +8,4 @@ Free, private, in-browser screening aid that flags ad-copy patterns that commonl
 
 Not legal advice. Not affiliated with, endorsed by or sponsored by Meta, TikTok, Google or YouTube. Official platform policies always take priority, and approval is never guaranteed.
 
-The optional Pro Remediation Packet is planned and not on sale yet.
+The optional Pro Remediation Packet ($29, 22-page PDF + editable Markdown) is sold as a one-time digital download on Gumroad: https://seungchul.gumroad.com/l/ad-policy-preflight-pro — not legal advice; no approval is guaranteed.
